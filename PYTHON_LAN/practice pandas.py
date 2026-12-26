@@ -19,11 +19,6 @@ print(df[["Maths", "Science", "Hindi"]].std())
 
 
 
-
-
-
-
-
 import pandas as pd
 
 # Create
